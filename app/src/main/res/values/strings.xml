@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">Saving Cents</string>
+
+    <!-- Login -->
+    <string name="login_title">Login</string>
+    <string name="login_email">E-mail</string>
+    <string name="login_email_hint">Enter your email</string>
+    <string name="login_password">Password</string>
+    <string name="login_password_hint">Enter your password</string>
+    <string name="login_button">Login</string>
+    <string name="login_demo_hint">Try demo / demo</string>
+    <string name="login_invalid">Invalid email or password</string>
+    <string name="login_required">Email and password are required</string>
+    <string name="login_no_account">No Account? </string>
+    <string name="login_sign_up">Sign up</string>
+    <string name="login_logo_description">Saving Cents logo</string>
+
+    <!-- Register -->
+    <string name="register_title">Create Account</string>
+    <string name="register_first_name">First Name</string>
+    <string name="register_first_name_hint">Bontle</string>
+    <string name="register_last_name">Last Name</string>
+    <string name="register_last_name_hint">Kempton</string>
+    <string name="register_email">E-mail</string>
+    <string name="register_email_hint">Enter your email</string>
+    <string name="register_password">Password</string>
+    <string name="register_confirm_password">Confirm Password</string>
+    <string name="register_password_rules">8+ characters, 1 uppercase, 1 number, 1 symbol</string>
+    <string name="register_button">Create Account</string>
+    <string name="register_terms">By continuing, you agree to our Terms of Service and Privacy Policy.</string>
+    <string name="register_err_first_name">Please enter your first name</string>
+    <string name="register_err_last_name">Please enter your last name</string>
+    <string name="register_err_email">Please enter a valid email address</string>
+    <string name="register_err_password_short">Password must be at least 8 characters</string>
+    <string name="register_err_password_uppercase">Password must include an uppercase letter</string>
+    <string name="register_err_password_lowercase">Password must include a lowercase letter</string>
+    <string name="register_err_password_digit">Password must include a number</string>
+    <string name="register_err_password_symbol">Password must include a symbol</string>
+    <string name="register_err_password_mismatch">Passwords do not match</string>
+    <string name="register_err_email_taken">An account with this email already exists</string>
+
+    <!-- Main hub -->
+    <string name="main_greeting">Hi, %1$s</string>
+    <string name="main_subtitle">What would you like to do today?</string>
+    <string name="main_categories">Categories</string>
+    <string name="main_categories_desc">Organise where your money goes</string>
+    <string name="main_add_expense">Add expense</string>
+    <string name="main_add_expense_desc">Log a new expense entry</string>
+    <string name="main_reports">Reports &amp; insights</string>
+    <string name="main_reports_desc">See spending per category and goal progress</string>
+    <string name="main_goals">Monthly goals</string>
+    <string name="main_goals_desc">Set your min and max spending targets</string>
+    <string name="main_logout">Log out</string>
+
+    <!-- Categories -->
+    <string name="categories_title">Categories</string>
+    <string name="categories_empty">No categories yet. Tap + to add your first.</string>
+    <string name="categories_add_title">New category</string>
+    <string name="categories_add_name">Category name</string>
+    <string name="categories_add_color">Pick a color</string>
+    <string name="categories_add_save">Save</string>
+    <string name="categories_add_cancel">Cancel</string>
+    <string name="categories_add_duplicate">A category with that name already exists</string>
+    <string name="categories_add_empty">Please enter a name</string>
+
+    <!-- Add expense -->
+    <string name="expense_title">Add expense</string>
+    <string name="expense_description">Description</string>
+    <string name="expense_amount">Amount</string>
+    <string name="expense_date">Date</string>
+    <string name="expense_start_time">Start time</string>
+    <string name="expense_end_time">End time</string>
+    <string name="expense_category">Category</string>
+    <string name="expense_photo">Receipt photo (optional)</string>
+    <string name="expense_take_photo">Take photo</string>
+    <string name="expense_pick_photo">Pick from gallery</string>
+    <string name="expense_remove_photo">Remove</string>
+    <string name="expense_save">Save expense</string>
+    <string name="expense_saved">Expense saved</string>
+
+    <string name="expense_err_description">Please enter a description</string>
+    <string name="expense_err_amount">Enter an amount greater than 0</string>
+    <string name="expense_err_category">Create a category first</string>
+    <string name="expense_err_time_order">End time must be after start time</string>
+    <string name="expense_err_no_camera">No camera app available on this device</string>
+    <string name="expense_err_camera_permission">Camera permission is required to take a photo</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Monthly goals</string>
+    <string name="goals_subtitle">Set how much you aim to spend in a month. We\'ll show how you\'re tracking against this band.</string>
+    <string name="goals_min_hint">Minimum monthly spend</string>
+    <string name="goals_max_hint">Maximum monthly spend</string>
+    <string name="goals_save">Save goals</string>
+    <string name="goals_saved">Goals saved</string>
+    <string name="goals_err_amount">Enter a valid amount for both goals</string>
+    <string name="goals_err_order">Maximum must be greater than minimum</string>
+
+    <!-- Reports -->
+    <string name="reports_title">Reports &amp; insights</string>
+    <string name="reports_status_heading">This month vs your goals</string>
+    <string name="reports_graph_heading">Spending by category</string>
+    <string name="reports_period">Period</string>
+    <string name="reports_empty">No expenses in this period yet</string>
+    <string name="reports_legend">Yellow line = minimum goal · Red line = maximum goal</string>
+    <string name="reports_limit_min">Min %1$s</string>
+    <string name="reports_limit_max">Max %1$s</string>
+    <string name="reports_status_under">Below your minimum — you\'ve spent less than planned</string>
+    <string name="reports_status_within">On track — you\'re inside your budget band</string>
+    <string name="reports_status_over">Over budget — you\'ve passed your maximum</string>
+    <string name="reports_status_detail">Spent %1$s · Goal %2$s – %3$s</string>
+    <string name="reports_no_goals">No goals set yet</string>
+    <string name="reports_no_goals_detail">Set a monthly min and max on the Goals screen to track your progress here.</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancel</string>
+</resources>
